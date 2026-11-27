@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <title>樂高梳子｜Harvey 的小天地</title>
+  <!-- 改了 style.css 或 read-aloud.js 時，要把 ?v= 後面的版本號一起改掉，瀏覽器才會抓新的檔案 -->
+  <style>img{max-width:100%;height:auto}</style>
+  <link rel="stylesheet" href="style.css?v=20261127a">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <a class="logo" href="index.html">🌿 Harvey 的小天地</a>
+      <nav>
+        <a href="index.html">首頁</a>
+        <a href="mung-bean-diary.html">綠豆發芽日記</a>
+        <a href="firefly.html">螢火蟲作品</a>
+        <a href="italian-dinner.html">義大利麵餐廳</a>
+        <a href="lego-comb.html">樂高梳子</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="lego">
+    <section class="hero hero-lego">
+      <div class="emoji">🧱 → 🪮</div>
+      <h1>我用樂高做的梳子</h1>
+      <p>作者：Harvey　｜　2026 年 11 月 27 日（星期五）</p>
+    </section>
+
+    <section class="info-box lego-box">
+      <h2>🧱 我的作品</h2>
+      <p>今天我蓋了梳子，它是用樂高做的。雖然看起來不像真的，但是啊，<strong>真的可以用來梳頭髮！</strong></p>
+    </section>
+
+    <section class="conclusion lego-quiz">
+      <h2>👀 大家注意看哦！</h2>
+      <p class="quiz-q">樂高梳子，是不是真的可以梳頭髮呀？</p>
+      <button type="button" class="quiz-btn" id="quiz-btn">🤔 按我看答案</button>
+      <p class="quiz-a" id="quiz-a" hidden>✅ 可以！真的可以用來梳頭髮！</p>
+    </section>
+
+    <h2>📸 從不同的方向看</h2>
+    <div class="food-grid">
+      <article class="food-card">
+        <img src="images/lego-comb-top.jpg" alt="從上面看樂高梳子" data-zoom>
+        <div class="food-body">
+          <h3>⬆️ 從上面看</h3>
+          <p>梳子的頭是用藍色和白色的樂高蓋的，旁邊有一根黑色長長的棒子。</p>
+        </div>
+      </article>
+      <article class="food-card">
+        <img src="images/lego-comb-side.jpg" alt="從側面看樂高梳子" data-zoom>
+        <div class="food-body">
+          <h3>➡️ 從旁邊看</h3>
+          <p>下面插了一根一根的小棒子，就是梳子的齒。</p>
+        </div>
+      </article>
+      <article class="food-card">
+        <img src="images/lego-comb-teeth.jpg" alt="樂高梳子的梳齒" data-zoom>
+        <div class="food-body">
+          <h3>🪮 梳齒那一面</h3>
+          <p>翻過來看，有好多藍色和黑色的小棒子，排得整整齊齊，可以梳頭髮！</p>
+        </div>
+      </article>
+    </div>
+
+    <section class="info-box lego-box">
+      <h2>🔧 梳子的每個部分</h2>
+      <ul class="part-list">
+        <li><span>⚫</span><strong>握把：</strong>黑色長長的棒子，手拿這裡。</li>
+        <li><span>🟦</span><strong>梳子的頭：</strong>藍色和白色的樂高積木疊起來。</li>
+        <li><span>🪮</span><strong>梳齒：</strong>很多藍色和黑色的小棒子，用來梳頭髮。</li>
+      </ul>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden><img alt=""></div>
+
+  <footer>© Harvey 的小天地</footer>
+
+  <script>
+    // 按按鈕看答案
+    (function () {
+      var btn = document.getElementById('quiz-btn');
+      var ans = document.getElementById('quiz-a');
+      btn.addEventListener('click', function () {
+        ans.hidden = false;
+        btn.hidden = true;
+      });
+    })();
+
+    // 點照片放大，再點一下關閉
+    (function () {
+      var box = document.getElementById('lightbox');
+      var big = box.querySelector('img');
+      document.querySelectorAll('img[data-zoom]').forEach(function (img) {
+        img.addEventListener('click', function () {
+          big.src = img.src;
+          big.alt = img.alt;
+          box.hidden = false;
+        });
+      });
+      box.addEventListener('click', function () { box.hidden = true; });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') box.hidden = true; });
+    })();
+  </script>
+  <script src="read-aloud.js?v=20261127a"></script>
+</body>
+</html>
