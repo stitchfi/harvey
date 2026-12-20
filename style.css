@@ -258,9 +258,25 @@ main {
 img[data-zoom] { cursor: zoom-in; }
 .growth-strip {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   gap: 12px;
 }
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  max-width: 520px;
+  margin: 10px 0;
+}
+.photo-grid img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+}
+.entry-soil { border: 3px solid var(--bean); }
+.entry-soil::before { content: "🪴"; }
 .growth-strip figure { margin: 0; text-align: center; }
 .growth-strip img {
   width: 100%;
@@ -632,6 +648,6 @@ footer {
 @media (max-width: 600px) {
   .hero h1 { font-size: 1.6rem; }
   .site-header nav a { margin-left: 0; margin-right: 14px; }
-  .growth-strip { grid-template-columns: repeat(2, 1fr); }
+  .growth-strip { grid-template-columns: repeat(3, 1fr); }
   .photo-pair { grid-template-columns: 1fr; }
 }
