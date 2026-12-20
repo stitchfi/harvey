@@ -603,6 +603,39 @@ img[data-zoom] { cursor: zoom-in; }
 .hero-space .tts-btn { border-color: #ffd166; color: #ffd166; background: transparent; }
 .space .tts-btn.playing { background: #5b47b5; color: #fff; }
 
+/* ---------- 聖誕青蛙 ---------- */
+.hero-xmas {
+  background:
+    radial-gradient(circle at 12% 25%, #fff 2px, transparent 3px),
+    radial-gradient(circle at 85% 18%, #fff 2px, transparent 3px),
+    radial-gradient(circle at 70% 80%, #fff 2px, transparent 3px),
+    radial-gradient(circle at 25% 78%, #fff 2px, transparent 3px),
+    radial-gradient(circle at 50% 12%, #fff 1.5px, transparent 2.5px),
+    linear-gradient(160deg, #c0392b, #8e1f1f);
+  color: #fff;
+}
+.hero-xmas h1 { color: #fff; }
+.hero-xmas p { color: #ffe3e0; }
+.xmas-main { margin: 0 0 24px; }
+.xmas-main img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 20px;
+  display: block;
+  box-shadow: var(--shadow);
+  border: 6px solid #fff;
+}
+.xmas .food-card img { aspect-ratio: 1 / 1; height: auto; object-fit: cover; }
+.xmas-box { border-left-color: #c0392b; }
+.xmas-box h2 { color: #8e1f1f; }
+.xmas .food-body h3, .xmas .steps h3 { color: #1e6b3a; }
+.xmas .step-emoji { background: #fde8e6; }
+.xmas .step-emoji::after { background: #c0392b; }
+.xmas .tts-btn { border-color: #c0392b; color: #8e1f1f; }
+.xmas .tts-btn.playing { background: #c0392b; color: #fff; }
+.hero-xmas .tts-btn { border-color: #fff; color: #fff; background: transparent; }
+
 /* ---------- 朗讀按鈕 ---------- */
 .tts-btn {
   font: inherit;
