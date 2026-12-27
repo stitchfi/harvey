@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <title>羊牧場｜Harvey 的小天地</title>
+  <!-- 改了 style.css 或 read-aloud.js 時，要把 ?v= 後面的版本號一起改掉，瀏覽器才會抓新的檔案 -->
+  <style>img{max-width:100%;height:auto}</style>
+  <link rel="stylesheet" href="style.css?v=20261227b">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <a class="logo" href="index.html">🌿 Harvey 的小天地</a>
+      <nav>
+        <a href="index.html">首頁</a>
+        <a href="mung-bean-diary.html">綠豆發芽日記</a>
+        <a href="firefly.html">螢火蟲作品</a>
+        <a href="italian-dinner.html">義大利麵餐廳</a>
+        <a href="lego-comb.html">樂高梳子</a>
+        <a href="snowflake-shuttle.html">雪花片太空梭</a>
+        <a href="christmas-frog.html">聖誕青蛙</a>
+        <a href="goat-farm.html">羊牧場</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="farm">
+    <section class="hero hero-farm">
+      <div class="emoji">🐐🌿🐑</div>
+      <h1>羊牧場</h1>
+      <p>作者：Harvey　｜　地點：高雄的羊牧場　｜　2026 年 12 月</p>
+    </section>
+
+    <section class="baa-box">
+      <h2>🐐 跟小羊打招呼</h2>
+      <p class="baa-text" id="baa-text">小羊還不認識你，要跟牠說什麼呢？</p>
+      <div class="baa-goat" id="baa-goat" aria-hidden="true">🐐</div>
+      <button type="button" class="baa-btn" id="baa-btn">說「咩～」</button>
+    </section>
+
+    <h2>📖 我在羊牧場</h2>
+    <ol class="steps">
+      <li>
+        <span class="step-emoji">🗣️</span>
+        <div>
+          <h3>跟小羊說咩</h3>
+          <p>我們還沒去餵大羊的時候，小羊不認識我們，所以我們要跟牠說：「咩～」</p>
+        </div>
+      </li>
+      <li>
+        <span class="step-emoji">🌾</span>
+        <div>
+          <h3>餵大羊</h3>
+          <p>我們也有餵大羊。大羊的力氣很大，會咬得很緊很緊，所以我們要拉拉拉拉拉！</p>
+        </div>
+      </li>
+      <li>
+        <span class="step-emoji">🤝</span>
+        <div>
+          <h3>當好朋友</h3>
+          <p>小羊很可愛，所以我就摸摸牠的頭，跟牠當好朋友啦！</p>
+        </div>
+      </li>
+      <li>
+        <span class="step-emoji">👋</span>
+        <div>
+          <h3>說拜拜</h3>
+          <p>最後我們要走了，就跟小羊說拜拜，也跟大羊說拜拜。</p>
+        </div>
+      </li>
+    </ol>
+
+    <div class="photo-pair">
+      <img src="images/sheep-eat.jpg" alt="大羊咬著草，我們在餵牠" data-zoom>
+      <img src="images/sheep-grass.jpg" alt="羊站起來要吃草" data-zoom>
+    </div>
+
+    <h2>👀 我還看到</h2>
+    <div class="food-grid">
+      <article class="food-card">
+        <img src="images/sheep-dog.jpg" alt="長得像小狗的羊" data-zoom>
+        <div class="food-body">
+          <h3>🐶 長得像小狗的羊</h3>
+          <p>有一隻羊長得好像小狗！耳朵垂垂的。</p>
+        </div>
+      </article>
+      <article class="food-card">
+        <img src="images/sheep-ducks.jpg" alt="池塘裡的鴨子" data-zoom>
+        <div class="food-body">
+          <h3>🦆 五隻鴨子</h3>
+          <p>池塘裡有好幾隻鴨子在游泳，我看到五隻！</p>
+        </div>
+      </article>
+      <article class="food-card">
+        <img src="images/sheep-drum.jpg" alt="可以敲的木頭" data-zoom>
+        <div class="food-body">
+          <h3>🥁 敲敲打打的木頭</h3>
+          <p>可以敲敲打打的木頭，敲起來很像在打鼓一樣。</p>
+        </div>
+      </article>
+    </div>
+
+    <section class="snack-box">
+      <h2>🍇 點心時間</h2>
+      <div class="snack-list">
+        <div class="snack"><span>🍇</span>葡萄汁</div>
+        <div class="snack"><span>🥛</span>羊奶</div>
+        <div class="snack"><span>🍬</span>糖果</div>
+      </div>
+      <p>我去拿點心，喝了葡萄汁、羊奶，還吃了糖果，呀呀呀呀呀！</p>
+    </section>
+
+    <h2>📸 羊牧場相簿</h2>
+    <div class="gallery">
+      <figure><img src="images/sheep-baby-3.jpg" alt="好幾隻小羊" data-zoom><figcaption>小羊們</figcaption></figure>
+      <figure><img src="images/sheep-baby-2.jpg" alt="小羊在吃東西" data-zoom><figcaption>小羊在吃飯</figcaption></figure>
+      <figure><img src="images/sheep-baby-1.jpg" alt="小羊從欄杆探出頭" data-zoom><figcaption>小羊探出頭</figcaption></figure>
+      <figure><img src="images/sheep-white.jpg" alt="白色的大羊" data-zoom><figcaption>白色的大羊</figcaption></figure>
+      <figure><img src="images/sheep-fence.jpg" alt="羊趴在欄杆上" data-zoom><figcaption>趴在欄杆上</figcaption></figure>
+      <figure><img src="images/sheep-koi.jpg" alt="池塘裡的魚" data-zoom><figcaption>池塘裡的魚</figcaption></figure>
+    </div>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden><img alt=""></div>
+
+  <footer>© Harvey 的小天地</footer>
+
+  <script>
+    // 跟小羊說咩
+    (function () {
+      var btn = document.getElementById('baa-btn');
+      var text = document.getElementById('baa-text');
+      var goat = document.getElementById('baa-goat');
+      var lines = ['小羊：咩～', '小羊靠過來了！咩咩～', '小羊認識你了，你們是好朋友！🤝'];
+      var n = 0;
+      btn.addEventListener('click', function () {
+        text.textContent = lines[Math.min(n, lines.length - 1)];
+        n++;
+        goat.classList.remove('hop');
+        void goat.offsetWidth;
+        goat.classList.add('hop');
+        if (n >= lines.length) { btn.textContent = '再說一次「咩～」'; n = 0; }
+        if ('speechSynthesis' in window) {
+          var u = new SpeechSynthesisUtterance('咩～');
+          u.lang = 'zh-TW';
+          u.rate = 0.8;
+          speechSynthesis.cancel();
+          speechSynthesis.speak(u);
+        }
+      });
+    })();
+
+    // 點照片放大，再點一下關閉
+    (function () {
+      var box = document.getElementById('lightbox');
+      var big = box.querySelector('img');
+      document.querySelectorAll('img[data-zoom]').forEach(function (img) {
+        img.addEventListener('click', function () {
+          big.src = img.src;
+          big.alt = img.alt;
+          box.hidden = false;
+        });
+      });
+      box.addEventListener('click', function () { box.hidden = true; });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') box.hidden = true; });
+    })();
+  </script>
+  <script src="read-aloud.js?v=20261227b"></script>
+</body>
+</html>

@@ -636,6 +636,51 @@ img[data-zoom] { cursor: zoom-in; }
 .xmas .tts-btn.playing { background: #c0392b; color: #fff; }
 .hero-xmas .tts-btn { border-color: #fff; color: #fff; background: transparent; }
 
+/* ---------- 羊牧場 ---------- */
+.hero-farm { background: linear-gradient(160deg, #e3f4d7, #fff3d6); }
+.hero-farm h1 { color: #4f7a28; }
+.farm .food-body h3, .farm .steps h3 { color: #4f7a28; }
+.farm .step-emoji { background: #eef7e4; }
+.farm .photo-pair { margin-bottom: 32px; }
+.farm .photo-pair img { aspect-ratio: 4 / 3; object-fit: cover; }
+.baa-box {
+  background: linear-gradient(160deg, #8cc66a, #5c9c3c);
+  color: #fff;
+  border-radius: 20px;
+  padding: 20px;
+  margin-bottom: 32px;
+  text-align: center;
+}
+.baa-box h2 { margin-top: 0; color: #fff; }
+.baa-text { margin: 0; font-size: 1.1rem; min-height: 1.7em; font-weight: 700; }
+.baa-goat { font-size: 3.2rem; margin: 6px 0 12px; display: inline-block; }
+.baa-goat.hop { animation: goathop 0.6s ease-out; }
+@keyframes goathop {
+  0% { transform: translateY(0); }
+  40% { transform: translateY(-22px) rotate(-8deg); }
+  100% { transform: translateY(0); }
+}
+.baa-btn {
+  font: inherit; font-size: 1.05rem; font-weight: 700;
+  padding: 10px 22px; border-radius: 999px; border: none;
+  background: #fff3d6; color: #4f7a28; cursor: pointer;
+}
+.snack-box {
+  background: #fff3d6;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 32px;
+}
+.snack-box h2 { margin-top: 0; color: #a0602a; }
+.snack-list { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 8px; }
+.snack { background: #fff; border-radius: 14px; padding: 10px 16px; font-weight: 700; box-shadow: var(--shadow); }
+.snack span { font-size: 1.6rem; margin-right: 6px; vertical-align: middle; }
+.farm .tts-btn, .farm .food-card .tts-btn { border-color: #5c9c3c; color: #4f7a28; }
+.farm .tts-btn.playing, .farm .food-card .tts-btn.playing { background: #5c9c3c; color: #fff; }
+.baa-box .tts-btn { border-color: #fff; color: #fff; background: transparent; }
+.snack-box .tts-btn { border-color: #a0602a; color: #a0602a; }
+@media (prefers-reduced-motion: reduce) { .baa-goat.hop { animation: none; } }
+
 /* ---------- 朗讀按鈕 ---------- */
 .tts-btn {
   font: inherit;
