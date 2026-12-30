@@ -681,6 +681,19 @@ img[data-zoom] { cursor: zoom-in; }
 .snack-box .tts-btn { border-color: #a0602a; color: #a0602a; }
 @media (prefers-reduced-motion: reduce) { .baa-goat.hop { animation: none; } }
 
+.goat-sizes { margin: 0 auto 32px; max-width: 620px; }
+.goat-sizes-photo { position: relative; }
+.goat-sizes-photo img { width: 100%; border-radius: 16px; display: block; box-shadow: var(--shadow); }
+.goat-sizes figcaption { text-align: center; margin-top: 10px; font-weight: 700; color: #4f7a28; }
+.size-tag {
+  position: absolute; right: 4%; pointer-events: none;
+  background: #fff3d6; color: #4f7a28; font-weight: 700; line-height: 1.3;
+  padding: 4px 14px; border-radius: 999px; box-shadow: var(--shadow);
+}
+.tag-big { top: 3%; font-size: 1.5rem; }
+.tag-mid { top: 27%; font-size: 1.15rem; }
+.tag-small { bottom: 6%; font-size: 0.9rem; }
+
 /* ---------- 朗讀按鈕 ---------- */
 .tts-btn {
   font: inherit;
