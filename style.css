@@ -742,3 +742,7 @@ footer {
   .growth-strip { grid-template-columns: repeat(3, 1fr); }
   .photo-pair { grid-template-columns: 1fr; }
 }
+
+/* 小的朗讀按鈕（照片說明、段落標題、選單、頁尾） */
+.tts-btn.tts-mini { font-size: 0.8rem; line-height: 1.5; padding: 2px 9px; margin-left: 6px; }
+.launch-box .tts-btn { border-color: #ffd166; color: #ffd166; background: transparent; }
